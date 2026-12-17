@@ -1,11 +1,11 @@
-# Templates & Worked Example — AI Code Assistant (AI-15)
+# Templates & Worked Example - AI Code Assistant
 
 ## Template 1: Phiếu Đặc tả & Kế hoạch Kiểm thử (Spec-First & Test Matrix)
 
 ```markdown
 ### Đặc tả kỹ thuật ngắn (Mini-Spec)
 - **Mục tiêu**: [Hàm/Endpoint làm gì]
-- **Đầu vào (Inputs)**: `[param: type]` — Ràng buộc: [VD: > 0, không rỗng, max length]
+- **Đầu vào (Inputs)**: `[param: type]` - Ràng buộc: [VD: > 0, không rỗng, max length]
 - **Đầu ra (Outputs)**: `[ReturnType]` hoặc `[HTTP Status + JSON schema]`
 - **Lỗi ngoại lệ (Error Cases)**: [InvalidInputError, NotFoundError, Timeout...]
 

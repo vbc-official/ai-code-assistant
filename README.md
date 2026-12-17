@@ -1,6 +1,6 @@
-# AI Code Assistant (`AI-15`)
+# AI Code Assistant
 
-> **Viết mã, tìm lỗi và phát triển ứng dụng.** — Dành cho **Lập trình viên** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Development`
+> **Viết mã, tìm lỗi và phát triển ứng dụng.** - Dành cho **Lập trình viên** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Development`
 
 Viết mã, tìm lỗi và phát triển ứng dụng.
 
@@ -18,14 +18,14 @@ Viết mã, tìm lỗi và phát triển ứng dụng.
 
 1. **Thiết kế theo đặc tả (Spec-First Design)**
 2. **Viết mã sạch theo mô-đun (Clean Modular Implementation)**
-3. **Gỡ lỗi tận gốc (Root-Cause Debugging — khi xử lý bug)**
+3. **Gỡ lỗi tận gốc (Root-Cause Debugging - khi xử lý bug)**
 4. **Kiểm thử tự động (Unit & Integration Testing)**
 5. **Rà soát bảo mật OWASP & Hiệu năng (Security & Performance Review)**
 
 ## Tài liệu bên trong
 
-- [skills/ai-code-assistant/SKILL.md](./skills/ai-code-assistant/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-code-assistant/references/templates.md](./skills/ai-code-assistant/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-code-assistant/SKILL.md](./skills/ai-code-assistant/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-code-assistant/references/templates.md](./skills/ai-code-assistant/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -47,5 +47,5 @@ Chép thư mục `skills/ai-code-assistant/` vào thư mục skills tương ứn
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

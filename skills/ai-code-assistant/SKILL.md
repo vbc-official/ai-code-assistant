@@ -16,7 +16,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Code Assistant (AI-15)
+# AI Code Assistant
 
 Kỹ năng đồng hành cùng **Lập trình viên** theo tư duy kỹ nghệ phần mềm chuẩn mực: thiết kế từ đặc tả, mã nguồn sạch dễ bảo trì, gỡ lỗi tận gốc và kiểm chứng bằng test.
 
@@ -50,7 +50,7 @@ Kỹ năng đồng hành cùng **Lập trình viên** theo tư duy kỹ nghệ p
    - Không lặp lại logic (DRY); tách cấu hình/hằng số khỏi logic nghiệp vụ.
    - Chỉ thêm chú thích giải thích *tại sao* (why) ở những đoạn xử lý không hiển nhiên, tránh chú thích thừa mô tả lại cú pháp.
 
-3. **Gỡ lỗi tận gốc (Root-Cause Debugging — khi xử lý bug)**
+3. **Gỡ lỗi tận gốc (Root-Cause Debugging - khi xử lý bug)**
    - Tái hiện giả thuyết lỗi từ triệu chứng -> truy vết luồng dữ liệu -> xác định nguyên nhân gốc (root cause), không vá triệu chứng bề mặt.
    - Đề xuất bản sửa tối thiểu nhưng triệt để, kèm test hồi quy (regression test) để lỗi không tái diễn.
    - Kiểm tra xem lỗi tương tự có xuất hiện ở các hàm/endpoint lân cận hay không.
