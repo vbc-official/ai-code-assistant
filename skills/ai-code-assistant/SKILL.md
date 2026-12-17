@@ -18,6 +18,8 @@ metadata:
 
 # AI Code Assistant
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng đồng hành cùng **Lập trình viên** theo tư duy kỹ nghệ phần mềm chuẩn mực: thiết kế từ đặc tả, mã nguồn sạch dễ bảo trì, gỡ lỗi tận gốc và kiểm chứng bằng test.
 
 ## Khi nào kích hoạt (When to Use)
