@@ -1,19 +1,7 @@
 ---
 name: ai-code-assistant
-description: >
-  Hỗ trợ lập trình viên thiết kế theo đặc tả (spec-first), viết mã sạch theo mô-đun, gỡ lỗi tận gốc, viết kiểm thử tự động, rà soát bảo mật OWASP và tối ưu hiệu năng.
-  Use when writing new features, debugging root causes, writing unit/integration tests, reviewing OWASP security and performance, or refactoring codebases.
-metadata:
-  code: AI-15
-  title: "AI Code Assistant"
-  group: "Tiềm năng"
-  priority: null
-  target_users: "Lập trình viên"
-  score: 5
-  menu_categories:
-    - "Popular"
-    - "Development"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Code Assistant: >
 ---
 
 # AI Code Assistant
