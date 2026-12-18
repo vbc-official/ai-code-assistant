@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-code-assistant",
   "homepage": "https://github.com/vbc-official",
-  "description": "Write code, debug issues, and build applications. Viết mã, tìm lỗi và phát triển ứng dụng. Target: Developers / Lập trình viên.",
+  "description": "Write code, debug issues, and build applications | Viết mã, tìm lỗi và phát triển ứng dụng",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng cần viết mã, phát triển tính năng hoặc xây dựng ứng dụng mới từ yêu cầu nghiệp vụ",

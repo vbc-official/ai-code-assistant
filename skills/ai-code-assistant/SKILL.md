@@ -1,7 +1,7 @@
 ---
 name: ai-code-assistant
 description: >-
-  Use when applying AI Code Assistant: >
+  Use when you need to write code, debug issues, and build applications | Kích hoạt khi cần viết mã, tìm lỗi và phát triển ứng dụng.
 ---
 
 # AI Code Assistant

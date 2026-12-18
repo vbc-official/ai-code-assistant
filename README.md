@@ -56,6 +56,14 @@ Copy `skills/ai-code-assistant/` into `~/.gemini/config/skills/`, `~/.claude/ski
 - *"Cần tìm lỗi và sửa lỗi tận gốc (Root-Cause Debugging) từ stack trace, log hoặc hành vi sai lệch"*
 - *"Cần viết Unit Test / Integration Test để đảm bảo độ phủ các trường hợp biên (edge cases)"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Write code, debug issues, and build applications
+- **Target Audience:** Developers
+- **Operating Manual:** See [skills/ai-code-assistant/SKILL.md](./skills/ai-code-assistant/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-code-assistant to write code, debug issues, and build applications."*
+
 ---
 
 ## License / Giấy phép
